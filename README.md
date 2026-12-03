@@ -6,4 +6,4 @@ This is a flask app. You run RIFT_flask.py, open up your browser of choice, then
 
 You will need an environment in which you can run this. There's a requirements.txt in the top level.
 
-More detailed instructions to follow once I grab a non-technical person to help me workshop the instructions.
+This project is permanently shelved - this never got finished, and most of the details of this work are obsolete.
